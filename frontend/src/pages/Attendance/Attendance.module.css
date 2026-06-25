@@ -1,0 +1,119 @@
+/* Empty State Icon */
+.emptyIcon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+/* Students Cards Grid */
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+/* Student Card */
+.studentCard {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 4px solid #EF4444;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+/* Card Header */
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Absence Count */
+.absenceCount {
+  font-size: 28px;
+  font-weight: 800;
+  color: #EF4444;
+}
+
+/* Student Name */
+.studentName {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+/* Student Meta Info */
+.studentMeta {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+/* Percentage Row */
+.percentageRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+/* Percentage Label */
+.percentageLabel {
+  color: var(--text-muted);
+}
+
+/* Percentage Value */
+.percentageValue {
+  font-weight: 600;
+  color: #EF4444;
+}
+
+/* Progress Fill */
+.progressFill {
+  height: 100%;
+  background: #EF4444;
+  border-radius: 3px;
+}
+
+/* Contact Row */
+.contactRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+/* Contact Label */
+.contactLabel {
+  color: var(--text-muted);
+}
+
+/* Contact Value */
+.contactValue {
+  font-weight: 600;
+  direction: ltr;
+}
+
+/* Alert Button */
+.alertButton {
+  width: 100%;
+  padding: 9px;
+  background: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Alert Button Hover Effect */
+.alertButton:hover {
+  background: #FEE2E2;
+}

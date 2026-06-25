@@ -1,0 +1,67 @@
+/* Empty State Icon */
+.emptyIcon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+/* Parent Phone */
+.parentPhone {
+  direction: ltr;
+  text-align: right;
+}
+
+/* Pay Button */
+.payButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Subject Notice */
+.subjectNotice {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+/* Subject Notice Icon */
+.subjectNoticeIcon {
+  font-size: 18px;
+}
+
+/* Subject Notice Title */
+.subjectNoticeTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+/* Subject Notice Description */
+.subjectNoticeDesc {
+  font-size: 11px;
+  color: #64748B;
+}
+
+/* Delete Modal */
+.deleteModal {
+  max-width: 400px;
+}
+
+/* Delete Text */
+.deleteText {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Delete Warning */
+.deleteWarning {
+  font-size: 12px;
+  color: #EF4444;
+  margin-top: 8px;
+}
